@@ -29,7 +29,7 @@ I enjoy using data to understand how complicated things behave — whether that 
 ## A bit more about me
 
 ```python
-alex = {
+Thu = {
     "location": "Hanoi, Vietnam",
     "education": "Economics & Data Science @ NEU",
     "interests": [
