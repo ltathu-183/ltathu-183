@@ -178,50 +178,6 @@ I find it interesting because it connects data science with economics, infrastru
 
 ---
 
-<details>
-  <summary><b>⚡ GitHub Stats</b></summary>
-  <br />
-
-<p align="left">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=ltathu-183&show_icons=true&hide_border=true&theme=transparent"
-    alt="GitHub statistics"
-  />
-</p>
-
-</details>
-
-<details>
-  <summary><b>💻 Most Used Languages</b></summary>
-  <br />
-
-<img
- alt="Most Used Languages"
- src="https://github-readme-stats.vercel.app/api/top-langs/?username=ltathu-183&layout=compact&hide_border=true&theme=transparent"
-/>
-
-  <br />
-
-  <sub>
-    Language statistics reflect public repositories, not my ability to resist creating another Python project.
-  </sub>
-
-</details>
-
-<details>
-  <summary><b>🔥 Contribution Streak</b></summary>
-  <br />
-
-<img
- alt="GitHub Contribution Streak"
- src="https://github-readme-streak-stats.herokuapp.com/?user=ltathu-183&hide_border=true&theme=transparent"
-/>
-
-</details>
-
----
-
 <p align="center">
   <b>Stay curious. Build carefully. Question the metric.</b>
 </p>
