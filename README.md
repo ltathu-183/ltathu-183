@@ -182,10 +182,13 @@ I find it interesting because it connects data science with economics, infrastru
   <summary><b>⚡ GitHub Stats</b></summary>
   <br />
 
-<img
- alt="Thu's GitHub Stats"
- src="https://github-readme-stats.vercel.app/api?username=ltathu-183&show_icons=true&hide_border=true&theme=transparent"
-/>
+<p align="left">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=ltathu-183&show_icons=true&hide_border=true&theme=transparent"
+    alt="GitHub statistics"
+  />
+</p>
 
 </details>
 
