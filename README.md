@@ -1,9 +1,9 @@
-# Hi there, I'm Thu
+# Hi there, I'm Thu ✉️
 
-### Data Science Student · Curious Builder 
+### Data Science Student · Curious Builder · Ambitious Individual 👩‍💼
 
 
-## Welcome to my little corner of GitHub
+## ˖ ݁𖥔 ݁˖ Welcome to my little corner of GitHub ˖ ݁𖥔 ݁˖
 
 I’m a final-year **Economics and Data Science** student at the
 **National Economics University**, based in Hanoi, Vietnam.
