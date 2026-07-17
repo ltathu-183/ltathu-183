@@ -10,12 +10,12 @@ I’m a final-year **Economics and Data Science** student at the
 
 I enjoy using data to understand how complicated things behave — whether that means forecasting what may happen next, finding patterns hidden in text, or figuring out why a model with great metrics still makes questionable decisions.
 
-* 🎓 Studying Economics and Data Science
-* 📊 Interested in Data Science, Machine Learning and AI
-* 📈 Exploring time-series forecasting and uncertainty
-* 🛠️ Trying to turn notebook experiments into projects people can actually use
-* 💬 Working in Vietnamese and English
-* 🎯 Open to Data Science, AI and research opportunities
+* Studying Economics and Data Science 
+* Interested in Data Science, Machine Learning and AI 
+* Exploring time-series forecasting and uncertainty  
+* Trying to turn notebook experiments into projects people can actually use 
+* Working in Vietnamese and English 
+* Open to Data Science, AI and research opportunities 
 
 ---
 
@@ -70,7 +70,7 @@ Some are evidence that learning in public can get a little messy.
 
 ## Current interests
 
-### 📈 Time Series
+### Time Series 📈 
 
 I’m interested in forecasting problems where uncertainty matters as much as the final prediction.
 
@@ -78,7 +78,7 @@ Beyond asking *“What happens next?”*, I like asking:
 
 > How confident are we, what could go wrong, and what would that mean?
 
-### ⚡ Energy Systems
+### Energy Systems ⚡
 
 Energy is an area I’m currently exploring and working on.
 
@@ -179,9 +179,9 @@ I find it interesting because it connects data science with economics, infrastru
 ---
 
 <p align="center">
-  <b>Stay curious. Build carefully. Question the metric.</b>
+  <b>Stay curious. Build carefully. Question the metric. 🤓</b>
 </p>
 
 <p align="center">
-  Thanks for stopping by — feel free to explore my repositories!
+  Thanks for stopping by — feel free to explore my repositories! ⤵︎
 </p>
