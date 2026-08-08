@@ -1,6 +1,6 @@
 # Hi there, I'm Thu ✉️
 
-### Data Science Student · Curious Builder · Ambitious Individual 👩‍💼
+### Data Science Student 
 
 
 ## ˖ ݁𖥔 ݁˖ Welcome to my little corner of GitHub ˖ ݁𖥔 ݁˖
